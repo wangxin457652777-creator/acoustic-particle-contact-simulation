@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Acoustic particle simulation result",
+  "type": "object",
+  "required": [
+    "selected_metric",
+    "selected_conditions",
+    "config",
+    "nodes_um",
+    "sweep"
+  ],
+  "properties": {
+    "selected_metric": {
+      "type": "string"
+    },
+    "selected_metric_label": {
+      "type": "string"
+    },
+    "selected_conditions": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "control",
+          "magnetic_only",
+          "acoustic_only",
+          "magnetic_acoustic"
+        ]
+      }
+    },
+    "condition_definitions": {
+      "type": "array"
+    },
+    "contact_geometry_model": {
+      "enum": [
+        "center",
+        "surface"
+      ]
+    },
+    "distance_display_model": {
+      "enum": [
+        "center",
+        "surface"
+      ]
+    },
+    "distance_summary_model": {
+      "enum": [
+        "nearest",
+        "all_pair"
+      ]
+    },
+    "config": {
+      "type": "object"
+    },
+    "nodes_um": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "selected_index": {
+      "type": "integer"
+    },
+    "preview": {
+      "type": "object"
+    },
+    "sweep": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "density",
+          "densityA",
+          "densityB",
+          "totalDensity",
+          "countA",
+          "countB",
+          "totalCount",
+          "conditions",
+          "condition_trials"
+        ]
+      }
+    }
+  }
+}

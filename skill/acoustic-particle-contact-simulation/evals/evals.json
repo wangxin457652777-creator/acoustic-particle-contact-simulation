@@ -1,0 +1,47 @@
+{
+  "skill_name": "acoustic-particle-contact-simulation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a MATLAB script that compares Random and Acoustic particle distributions in a 400 by 400 by 600 um chamber. Please expand it so the acoustic standing-wave frequency is configurable, with the default 5 MHz, sound speed 1500 m/s, and chamber height 600 um reproducing nodes at 75, 225, 375, and 525 um. Keep the density sweep, t-test, error bars, and significance stars.",
+      "expected_output": "A MATLAB implementation with a config struct, computed acoustic nodes from frequency, Random/control versus Acoustic/magnetic_acoustic contact-rate statistics, p-values, error-bar plot, and a validation check for the four-node 5 MHz case.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Build the simulation for a cylindrical culture chamber instead of a rectangular box. I want to set bottom diameter and height, simulate random and acoustic-layered particles inside the cylinder, export JSON, and open an HTML page where I can rotate and zoom the 3D model.",
+      "expected_output": "A browser-viewer or MATLAB-plus-viewer solution that samples particles uniformly in a cylinder, computes cylinder volume in mL, exports positions and node layers to JSON, and creates an interactive 3D viewer with cylinder outline and camera controls.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Update the contact analysis so particles can be spheres, cylinders, or boxes. I still want the default center-distance contact rule, but the contact threshold factor should be adjustable so I can compare results for 1.0x, 1.5x, and 2.0x particle size.",
+      "expected_output": "A configurable particle model where shape affects rendering and inferred contact size, contact_factor controls threshold_um, threshold sweeps can be compared, and outputs include contact-rate curves and significance statistics.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "I want four groups in the web result: no magnetic no acoustic, magnetic only, acoustic only, and magnetic plus acoustic. I need checkboxes so I can choose which groups appear in the preview and exported Prism/JSON/publication results.",
+      "expected_output": "The viewer computes control, magnetic_only, acoustic_only, and magnetic_acoustic from comparable base samples, exposes result checkboxes, keeps Random/Acoustic aliases for compatibility, and exports only checked groups while retaining all condition metadata in JSON.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "What does the search radius coefficient mean in my A-around-B contact-rate model? Explain it in a beginner-friendly way and show how 1.5 times a 15 um cell diameter becomes the contact threshold.",
+      "expected_output": "An explanation that contact_factor is a unitless threshold multiplier, threshold_um = contact_factor * contact_size_um, 1.5 * 15 um = 22.5 um, and changing it changes classification strictness rather than particle positions.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "I need publication-ready output for this acoustic particle simulation. Generate editable scientific figures and tables for all core results: A-by-B contact rate, Fig. 2e cells-with-neighbors rate, nearest-neighbor and all-pair distances, particle counts versus density, acoustic node positions, and a clear 3D model snapshot. I want SVG/PDF plus 600 dpi PNG or TIFF, Prism-ready and Origin-ready CSV files, figure style presets, and an in-browser preview/editor before export.",
+      "expected_output": "A publication figure workflow that covers contact metrics, distance metrics, density/count summaries, acoustic node diagrams, parameter summaries, and 3D snapshots, with journal-grade styling, editable SVG/PDF, high-resolution raster export, Prism/Origin tables, and preview/edit controls that do not alter raw data.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "After several density sweeps, I want to save each run as a history card, click a density point on each card, compare multiple cards, then export only selected cards as Prism CSV, summary CSV, full JSON, PDF report, chart PNG, 3D PNG, VTP, video, or publication package.",
+      "expected_output": "A history drawer/card workflow where saved records preserve config snapshots, selected card index, metric, distances, nodes, counts, and sweep rows; exports require checked cards and reconstruct 3D/VTP/video from each card's selected density point.",
+      "files": []
+    }
+  ]
+}

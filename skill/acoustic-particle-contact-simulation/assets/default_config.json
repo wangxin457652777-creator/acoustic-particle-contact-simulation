@@ -1,0 +1,84 @@
+{
+  "chamber": {
+    "geometry": "box",
+    "width_um": 400,
+    "depth_um": 400,
+    "height_um": 600,
+    "diameter_um": 400
+  },
+  "acoustic": {
+    "frequency_MHz": 5,
+    "sound_speed_m_s": 1500,
+    "layer_sigma_um": 4
+  },
+  "magnetic": {
+    "enabled": true,
+    "azimuth_deg": 35,
+    "elevation_deg": 15
+  },
+  "particles": {
+    "A": {
+      "shape": "sphere",
+      "diameter_um": 15,
+      "height_um": 15,
+      "width_um": 15,
+      "depth_um": 15,
+      "contact_size_um": 15,
+      "color": "#27c17a",
+      "magnetic": false
+    },
+    "B": {
+      "shape": "cylinder",
+      "diameter_um": 5,
+      "height_um": 50,
+      "width_um": 15,
+      "depth_um": 15,
+      "contact_size_um": 50,
+      "color": "#ff6d83",
+      "magnetic": true
+    }
+  },
+  "conditions": [
+    "control",
+    "magnetic_only",
+    "acoustic_only",
+    "magnetic_acoustic"
+  ],
+  "simulation": {
+    "density_scale": {
+      "min": 0.1,
+      "max": 1.5,
+      "step": 0.1,
+      "unit": "x10^7 particles/mL"
+    },
+    "density_sweep_mode": "both_sweep",
+    "fixed_density_A": 0.5,
+    "fixed_density_B": 0.5,
+    "n_trials": 6,
+    "contact_factor": 1.5,
+    "rng_seed": 1,
+    "contact_geometry_model": "center"
+  },
+  "distance": {
+    "distance_model": "center",
+    "summary_model": "nearest"
+  },
+  "figures": {
+    "figure_set": "all",
+    "formats": [
+      "svg",
+      "png",
+      "tiff"
+    ],
+    "dpi": 600,
+    "style_preset": "journal",
+    "error_bar": "sd",
+    "journal_width": "single"
+  },
+  "output": {
+    "export_json": "simulation_results_current_webpage.json",
+    "viewer_html": "viewer.html",
+    "prism_csv": "prism_contact_rate_data.csv",
+    "paraview_vtp": "particle_model_paraview.vtp"
+  }
+}

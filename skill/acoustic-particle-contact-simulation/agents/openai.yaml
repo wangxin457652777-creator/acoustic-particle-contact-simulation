@@ -1,0 +1,4 @@
+interface:
+  display_name: "Acoustic Particle Contact Simulation"
+  short_description: "Simulate acoustic or magnetic cell/particle layering, contact rates, density sweeps, 3D preview, and publication outputs."
+  default_prompt: "Use the acoustic-particle-contact-simulation skill for acoustic/magnetic particle distribution, contact-rate, distance, 3D viewer, or publication figure tasks."

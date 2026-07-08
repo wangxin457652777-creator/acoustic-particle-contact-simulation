@@ -1,0 +1,93 @@
+{
+  "journal": {
+    "background": "#ffffff",
+    "control": "#303030",
+    "magnetic_only": "#2b7bbb",
+    "acoustic_only": "#e29122",
+    "magnetic_acoustic": "#c73a31",
+    "grid": "#e8e8e8",
+    "font_family": "Arial, Helvetica, sans-serif",
+    "font_size": 13,
+    "line_width": 2.6,
+    "point_size": 4,
+    "legend_position": "bottom"
+  },
+  "graphpad": {
+    "background": "#ffffff",
+    "control": "#111111",
+    "magnetic_only": "#1f78b4",
+    "acoustic_only": "#f39c12",
+    "magnetic_acoustic": "#d64032",
+    "grid": "#eeeeee",
+    "font_family": "Arial, Helvetica, sans-serif",
+    "font_size": 14,
+    "line_width": 3,
+    "point_size": 4.8,
+    "legend_position": "top"
+  },
+  "nature": {
+    "background": "#ffffff",
+    "control": "#4d4d4d",
+    "magnetic_only": "#0072b2",
+    "acoustic_only": "#e69f00",
+    "magnetic_acoustic": "#b7352b",
+    "grid": "#f0f0f0",
+    "font_family": "Arial, Helvetica, sans-serif",
+    "font_size": 12,
+    "line_width": 2.1,
+    "point_size": 3.4,
+    "legend_position": "right"
+  },
+  "science": {
+    "background": "#ffffff",
+    "control": "#1f1f1f",
+    "magnetic_only": "#0072b2",
+    "acoustic_only": "#d55e00",
+    "magnetic_acoustic": "#b2182b",
+    "grid": "#eeeeee",
+    "font_family": "Helvetica, Arial, sans-serif",
+    "font_size": 11,
+    "line_width": 2,
+    "point_size": 3.2,
+    "legend_position": "right"
+  },
+  "cell": {
+    "background": "#ffffff",
+    "control": "#2b2b2b",
+    "magnetic_only": "#1b75bb",
+    "acoustic_only": "#e58a1f",
+    "magnetic_acoustic": "#c43c39",
+    "grid": "#ece7df",
+    "font_family": "Arial, Helvetica, sans-serif",
+    "font_size": 13,
+    "line_width": 2.7,
+    "point_size": 4.2,
+    "legend_position": "top"
+  },
+  "contrast": {
+    "background": "#ffffff",
+    "control": "#000000",
+    "magnetic_only": "#005fbc",
+    "acoustic_only": "#cc7a00",
+    "magnetic_acoustic": "#e31a1c",
+    "grid": "#d7d7d7",
+    "font_family": "Arial, Helvetica, sans-serif",
+    "font_size": 14,
+    "line_width": 3.4,
+    "point_size": 5.4,
+    "legend_position": "bottom"
+  },
+  "dark3d": {
+    "background": "#071923",
+    "control": "#f3ead7",
+    "magnetic_only": "#4bc7ee",
+    "acoustic_only": "#f6c85f",
+    "magnetic_acoustic": "#ff5b4a",
+    "grid": "#345866",
+    "font_family": "Arial, Helvetica, sans-serif",
+    "font_size": 13,
+    "line_width": 2.8,
+    "point_size": 4.5,
+    "legend_position": "bottom"
+  }
+}
